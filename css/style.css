@@ -1,0 +1,17 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+}
+#mon-plateau {
+    width: 550px;
+    margin: auto;
+}
+#info {
+    text-align: center;
+}
